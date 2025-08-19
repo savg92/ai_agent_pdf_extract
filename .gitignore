@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Environment variables
+backend/.env
+backend/chroma_db_store/
+backend/vector_stores/
+backend/active_vector_store.json
+backend/embedding_config.json
+frontend/.env
+
+# VSCode settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Node.js
+node_modules/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary files and backups
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.#*
+
+# Data outputs (if generated)
+data/*.tmp
+data/*.log
+data/*.backup
+!data/
+data/*
+
+
